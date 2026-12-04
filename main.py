@@ -1,4 +1,4 @@
-"""main.py - Multi-Utility Toolkit (run this file)"""
+
 import importlib
 
 from toolkit import datetime_ops, math_ops, random_ops, uuid_ops, file_ops
@@ -20,9 +20,7 @@ def explore_module():
 
 def main():
     while True:
-        print("\n" + "=" * 30)
         print("Welcome to Multi-Utility Toolkit")
-        print("=" * 30)
         print("Choose an option:")
         print("1. Datetime and Time Operations")
         print("2. Mathematical Operations")
@@ -31,7 +29,6 @@ def main():
         print("5. File Operations (Custom Module)")
         print("6. Explore Module Attributes (dir())")
         print("7. Exit")
-        print("=" * 30)
         choice = input("Enter your choice: ")
 
         if choice == "1":
@@ -52,14 +49,10 @@ def main():
         elif choice == "6":
             explore_module()
         elif choice == "7":
-            print("\n" + "=" * 30)
             print("Thank you for using the Multi-Utility Toolkit!")
-            print("=" * 30)
             break
         else:
             print("Invalid choice! Try again.")
-
-
-# Main program runs only when this file is executed directly
+            
 if __name__ == "__main__":
     main()
